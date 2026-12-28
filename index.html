@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dragon Studio service information and direct WhatsApp enquiries.">
+  <title>Dragon Studio | Services &amp; enquiries</title>
+  <style>
+    :root { color-scheme: light; --paper: #faf7ef; --ink: #202521; --red: #a42c1c; --line: #d7d3c9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+    header, main, footer { width: min(66rem, 90%); margin: auto; }
+    header, nav { display: flex; align-items: center; flex-wrap: wrap; gap: 1.25rem; }
+    header { justify-content: space-between; padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+    a { color: inherit; text-underline-offset: .22em; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid #2863ad; outline-offset: 4px; }
+    .brand { font-weight: 800; letter-spacing: -.04em; }
+    .hero { display: grid; grid-template-columns: 3fr 2fr; align-items: center; gap: 3rem; padding: clamp(3rem, 8vw, 7rem) 0; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font: 600 clamp(3.4rem, 8vw, 7rem)/.95 Georgia, serif; letter-spacing: -.065em; }
+    h2 { font: 500 2rem/1.15 Georgia, serif; }
+    h3 { font-size: 1rem; }
+    .hero p { max-width: 38rem; margin: 1.5rem 0; }
+    .button { display: inline-block; background: var(--red); color: white; border-radius: .35rem; padding: .85rem 1.3rem; font-weight: 650; text-decoration: none; }
+    .button:hover { background: #802315; }
+    aside { background: #243b31; color: #fff9ec; padding: 2rem; border-radius: .5rem; }
+    aside strong, aside span { display: block; }
+    aside strong { margin: .8rem 0; font: 500 clamp(1.45rem, 3vw, 2rem)/1.25 Georgia, serif; }
+    .details { border-top: 1px solid var(--line); padding: 2.5rem 0; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1.75rem; }
+    .grid p { margin-top: .4rem; }
+    footer { border-top: 1px solid var(--line); padding: 1.5rem 0 3rem; }
+    summary { cursor: pointer; font-weight: 650; }
+    details p { max-width: 45rem; margin-top: .75rem; }
+    @media (max-width: 43rem) { .hero, .grid { grid-template-columns: 1fr; gap: 1.5rem; } }
+  </style>
+</head>
+<body>
+  <!-- Complete every bracketed field with verified details before publishing. -->
+  <header>
+    <span class="brand">Dragon Studio</span>
+    <nav aria-label="Main navigation"><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <h1 id="title">Dragon Studio</h1>
+        <p>[Describe the actual service customers can enquire about and who it is for.]</p>
+        <a class="button" href="https://wa.me/919217669468?text=I%20want%20to%20know%20more..">Enquire on WhatsApp</a>
+      </div>
+      <aside id="contact" aria-label="Contact details">
+        <span>WhatsApp enquiries</span>
+        <strong>+91 92176 69468</strong>
+        <span>You can edit the prefilled message before sending it.</span>
+      </aside>
+    </section>
+    <section id="services" class="details" aria-labelledby="details-heading">
+      <h2 id="details-heading">Service details</h2>
+      <div class="grid">
+        <div><h3>What’s included</h3><p>[List the services and what the customer receives.]</p></div>
+        <div><h3>Service area</h3><p>[Specify where the service is available and whether it is online or in person.]</p></div>
+        <div><h3>Pricing</h3><p>[Enter the actual price or explain how you quote. Include applicable fees and offer conditions.]</p></div>
+        <div><h3>Booking &amp; cancellation</h3><p>[Explain how customers confirm a booking and any deposit, cancellation or refund terms that apply.]</p></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <details><summary>Privacy &amp; enquiries</summary>
+      <p>This page opens WhatsApp when you select the enquiry button. Your message is sent when you press Send in WhatsApp. For questions about an enquiry or information you shared, contact Dragon Studio at +91 92176 69468.</p>
+    </details>
+  </footer>
+</body>
+</html>
